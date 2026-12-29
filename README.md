@@ -25,9 +25,6 @@ Os códigos foram escritos a partir de 2021 e podem pedir ajustes nas versões a
 
 O arquivo [LICENSE](LICENSE) vale **só para o código que eu escrevi**. Ele não cobre trechos de outras pessoas, que continuam sendo dos seus autores e estão creditados no README do projeto. As bibliotecas seguem as próprias licenças.
 
-Projetos com trechos de terceiros: [Painel de comando com motor](painel-de-comando/), [Botão com dupla função](botao-dupla-funcao/).
-
-
 ## Outras coleções
 
 - [Projetos com Arduino](https://github.com/3DostoProjects/arduino-projetos)
