@@ -40,14 +40,6 @@ Não precisa instalar bibliotecas além das que já vêm com a placa.
 
 Não ligue o VCC do IRF520. Una o GND do IRF520 ao GND da fonte. Em painéis reais, use proteção e parada de emergência feitas por hardware.
 
-## Créditos
-
-A lógica do botão com dupla função parte de um código de Bruno Raniere.
-
-## Licença
-
-O arquivo [LICENSE](../LICENSE) vale **só para a minha parte** deste projeto. Os trechos de Bruno Raniere continuam sendo dos seus autores e não estão cobertos por essa licença. Para usar esses trechos fora do estudo, consulte o autor original.
-
 ---
 
 **Dostoiewsky Carvalho** | [DostoLab Tecnologia LTDA](https://dostolab.com.br)
