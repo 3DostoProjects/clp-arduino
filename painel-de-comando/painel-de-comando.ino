@@ -1,8 +1,7 @@
 /*
  * Painel de comando com motor
  * Dostoiewsky Carvalho | DostoLab Tecnologia LTDA | https://dostolab.com.br
- * Licença: o arquivo LICENSE vale só para a minha parte.
- * Há trechos de terceiros, creditados no README desta pasta.
+
  */
 
 /*
